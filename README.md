@@ -1,5 +1,7 @@
 # Internal Knowledge Search
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FInternal-Knowledge-Search-181717?style=flat-square&logo=github)](https://github.com/kalyan870/Internal-Knowledge-Search) [![Primary language](https://img.shields.io/badge/Primary%20language-HTML-2563eb?style=flat-square)](https://github.com/kalyan870/Internal-Knowledge-Search) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://kalyan870.github.io/Internal-Knowledge-Search/)
+
 <p align="center"><strong>A RAG project concept for finding answers across internal documents and enterprise knowledge.</strong></p>
 
 ## Intended workflow
