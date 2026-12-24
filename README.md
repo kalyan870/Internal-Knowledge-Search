@@ -4,6 +4,12 @@
 
 <p align="center"><strong>A RAG project concept for finding answers across internal documents and enterprise knowledge.</strong></p>
 
+## Live preview
+
+![Live screenshot of Internal Knowledge Search](docs/screenshots/live-preview.png)
+
+[Open the live app →](https://kalyan870.github.io/Internal-Knowledge-Search/)
+
 ## Intended workflow
 
 ```mermaid
